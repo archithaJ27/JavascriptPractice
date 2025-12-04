@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Example</title>
+    <style rel="stylesheet" href="styles.css"></style>
+</head>
+<body>
+
+    <h1 id="title">DOM Output Will Appear Below</h1>
+
+    <p id="msg">This is original text</p>
+
+    <button style="color: rgb(6, 59, 59);background-color:aquamarine;" onclick="runDOM()">Click to Update DOM</button>
+
+    <hr>
+
+    <h2>Results:</h2>
+    <p id="result1"></p>
+    <p id="result2"></p>
+    <p id="result3"></p>
+<!-- --------------------------------------------------- -->
+
+    <h2 id="heading">Original Heading</h2>
+    <div id="box">This is a box</div>
+
+    <button style="color: blue; background-color:rgb(224, 118, 196);" onclick="changeText()">1. Change Text</button>
+    <button style="color: blue; background-color:rgb(224, 118, 196);" onclick="changeCSS()">2. Change CSS</button>
+    <button style="color: blue; background-color:rgb(224, 118, 196);" onclick="addElement()">3. Add New Element</button>
+    <button style="color: blue; background-color: rgb(224, 118, 196);" onclick="showOutput()">4. Show Output on Webpage</button>
+    <button style="color: blue;background-color:rgb(224, 118, 196);" onclick="showConsole()">5. Console Output</button>
+
+    <p id="output"></p>
+
+<!-- //-------------------------------------------------- -->
+
+     <h2>DOM </h2>
+
+    <!-- Task 6: Change Image -->
+    <img id="myImg" src="C:\Users\user\Desktop\JavaScript\image\image.png" width="100" />
+    <br><br>
+    <button onclick="changeImage()">6. Change Image</button>
+    <br><br>
+
+     <!-- Task 7: Hide / Show -->
+    <p id="text">This is a visible paragraph</p>
+    <button onclick="hideText()">7. Hide Text</button>
+    <button onclick="showText()">Show Text</button>
+    <br><br>
+
+    <!-- Task 8: Remove Element -->
+    <p id="removeMe">This paragraph will be removed.</p>
+    <button onclick="removeElement()">8. Remove Element</button>
+    <br><br>
+
+
+    <!-- Task 9: Read Input -->
+    <input type="text" id="userInput" placeholder="Type something..." />
+    <button onclick="readInput()">9. Read Input</button>
+    <p id="displayInput"></p>
+    <br>
+
+    <!-- Task 10: Change Multiple Elements -->
+    <p class="item">Item 1</p>
+    <p class="item">Item 2</p>
+    <p class="item">Item 3</p>
+    <button onclick="changeAll()">10. Change All Items</button>
+
+<script src="DOM.js"></script>
+</body>
+</html>

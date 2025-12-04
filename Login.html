@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let img = document.createElement("img");
+img.src = "image copy.png";
+img.width = 200;
+document.body.appendChild(img);
+        
+    document.body.style.fontFamily = "Arial";
+document.body.style.backgroundColor = "lightgreen";  
+let title = document.createElement("h2");
+title.innerText = "Login Page";
+document.body.appendChild(title);
+
+let user = document.createElement("input");
+user.placeholder = "Enter Username";
+document.body.appendChild(user);
+
+document.body.appendChild(document.createElement("br"));
+
+let pass = document.createElement("input");
+pass.type = "password";
+pass.placeholder = "Enter Password";
+document.body.appendChild(pass);
+
+document.body.appendChild(document.createElement("br"));
+let btn = document.createElement("button");
+btn.innerText = "Login";
+btn.style.backgroundColor = "blue"; 
+btn.style.color = "white";          
+btn.style.padding = "8px 15px";    
+btn.style.border = "none";
+btn.style.borderRadius = "5px";
+document.body.appendChild(btn);
+document.body.appendChild(document.createElement("br"));
+
+
+
+btn.onclick = function () {
+
+    if (user.value === "" || pass.value === "") {
+//---------------- If any field is empty------------
+        alert("⚠ Please enter username and password!");
+    } 
+    else {
+  //--------------If both fields have values------------
+        alert(
+            "******** LOGIN SUCCESSFULLY ********\n" +
+            "Username: " + user.value + "\n" +
+            "Password: " + pass.value
+        );
+    }
+
+    let link = document.createElement("a");
+link.href = "dom.html";  
+link.innerText = "Go to DOM Example Page";
+link.style.display = "block";   
+link.style.marginTop = "10px";
+
+document.body.appendChild(link);
+};
+document.body.appendChild(document.createElement("br"));
+document.body.appendChild(document.createElement("br"));
+console.log("login successfull");
+//document.write("hii");
+setInterval(() => {
+    console.log("Hello!");
+}, 2000);
+
+
+    </script>
+</body>
+</html>

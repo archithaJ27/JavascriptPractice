@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>This is a popup window</h2>
+<button onclick="openWin()">Open</button>
+<button onclick="moveWin()">Move</button>
+<button onclick="resizeWin()">Resize</button>
+<button onclick="closeWin()">Close</button>
+
+<script>
+let win;
+
+function openWin() {
+   win = window.open("popup.html", "popup", "width=300,height=200");
+}
+
+function moveWin() {
+   win.moveTo(100, 100);
+}
+
+function resizeWin() {
+   win.resizeTo(500, 400);
+}
+
+function closeWin() {
+   win.close();
+}
+</script>
+
+
+<!-- <script src="script.js" ></script>  -->
+<!--<script src="BOM.js" ></script> -->
+
+</body>
+</html>
